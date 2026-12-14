@@ -1,5 +1,13 @@
 [
   {
+    "title": "On Canonical Liftings, Group Actions, and Linkable Ring Signatures",
+    "event": "to appear at PKC27",
+    "date": "March 2027",
+    "authors": "A. Budroni, G. D'Alconzo, L. Errati, E. Persichetti",
+    "link": "https://eprint.iacr.org/2026/1348",
+    "award": ""
+  },
+  {
     "title": "Design, Efficiency and Decentralised Applications of Threshold Schnorr Signatures",
     "event": "FCIR25",
     "date": "October 2025",
